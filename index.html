@@ -2,91 +2,206 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#164b2d">
-  <title>Kisan Motor Sathi | Official Download</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f3f8f1;
-      color: #183b26;
-    }
-    header {
-      background: #164b2d;
-      color: white;
-      padding: 22px 8%;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .logo { font-size: 32px; }
-    header h2 { margin: 0; font-size: 21px; }
-    .hero {
-      text-align: center;
-      padding: 75px 20px;
-      background: linear-gradient(145deg,#164b2d,#287c43);
-      color: white;
-    }
-    .hero h1 { font-size: 38px; margin: 10px 0; }
-    .hero p {
-      max-width: 550px;
-      margin: 15px auto;
-      line-height: 1.7;
-      color: #e0f1e3;
-    }
-    .download-card {
-      background: white;
-      color: #183b26;
-      max-width: 430px;
-      margin: 30px auto 0;
-      padding: 30px;
-      border-radius: 18px;
-      box-shadow: 0 8px 30px #0002;
-    }
-    .download-card h2 { margin-top: 0; }
-    .download-btn {
-      display: block;
-      background: #218344;
-      color: white;
-      padding: 16px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: bold;
-      margin-top: 22px;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#164b2d">
 
-    .download-card p {
+<title>Kisan Motor Sathi | Official Download</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f8f1;
+  color: #183b26;
+}
+
+header {
+  background: #164b2d;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 32px;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(145deg,#164b2d,#287c43);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.hero p {
+  max-width: 550px;
+  margin: 15px auto;
+  line-height: 1.7;
+  color: #e0f1e3;
+}
+
+.download-card {
+  background: white;
+  color: #183b26;
+  max-width: 430px;
+  margin: 30px auto 0;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px #0002;
+}
+
+.download-card h2 {
+  margin-top: 0;
+}
+
+.download-card p {
   color: #344b3a;
   font-size: 15px;
   font-weight: 600;
   line-height: 1.6;
-  opacity: 1;
 }
-  
-    .download-btn:hover { background: #176b35; }
-    .info {
-      padding: 45px 20px;
-      text-align: center;
-    }
-    .info p { line-height: 1.8; }
-    .secondary {
-      color: #218344;
-      text-decoration: none;
-      display: inline-block;
-      margin: 12px;
-    }
-    footer {
-      background: #123923;
-      color: white;
-      text-align: center;
-      padding: 24px;
-      font-size: 13px;
-    }
-  </style>
+
+.download-btn {
+  display: block;
+  background: #218344;
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 22px;
+}
+
+.download-btn:hover {
+  background: #176b35;
+}
+
+section.info {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.info p {
+  line-height: 1.8;
+}
+
+.section-text {
+  max-width: 750px;
+  margin: auto;
+}
+
+.story {
+  background: white;
+  padding: 35px;
+  max-width: 850px;
+  margin: 25px auto;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px #0001;
+  text-align: left;
+  line-height: 1.9;
+}
+
+.story h3 {
+  color: #218344;
+  text-align: center;
+}
+
+.quote {
+  background: #e8f5e9;
+  padding: 22px;
+  border-radius: 12px;
+  text-align: center;
+  color: #176b35;
+  font-size: 21px;
+  font-weight: bold;
+  margin: 25px 0;
+}
+
+.features {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  max-width: 1050px;
+  margin: 35px auto;
+}
+
+.feature {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px #0001;
+  text-align: left;
+}
+
+.feature .emoji {
+  font-size: 35px;
+}
+
+.feature h3 {
+  color: #218344;
+}
+
+.feature p {
+  color: #526456;
+}
+
+.secondary {
+  color: #218344;
+  text-decoration: none;
+  display: inline-block;
+  margin: 12px;
+}
+
+.safety {
+  background: #fff8e6;
+  border-left: 5px solid #d99a18;
+  padding: 20px;
+  max-width: 850px;
+  margin: 25px auto;
+  border-radius: 10px;
+  text-align: left;
+  line-height: 1.7;
+}
+
+footer {
+  background: #123923;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .story {
+    padding: 22px;
+  }
+}
+</style>
 </head>
+
 <body>
 
 <header>
@@ -95,58 +210,315 @@
 </header>
 
 <section class="hero">
+
   <h1>Welcome to Kisan Motor Sathi</h1>
+
   <p>
-    Your farming companion. Download the official
-    Kisan Motor Sathi Android application.
+    A small step towards smarter farming.
+    Your farming companion designed to help
+    farmers remember to switch off their
+    irrigation motors on time.
   </p>
 
   <div class="download-card">
+
     <h2>Download for Android</h2>
+
     <p>Version 1.0.0</p>
     <p>APK · 68 MB</p>
 
     <a class="download-btn"
        href="https://github.com/Jas1singh/Kisan_Sathi_Downloads/releases/download/v1.0.0/KisanMotorSathi.apk">
+
        ⬇ DOWNLOAD APK
+
     </a>
 
     <p style="font-size:12px;color:#777">
       Android application · Version 1.0.0
     </p>
+
   </div>
+
 </section>
 
+
+<!-- ABOUT THE APP -->
+
 <section class="info">
-  <h2>About Kisan Motor Sathi</h2>
-  <p>
-    Kisan Motor Sathi is an Android application
-    designed for the farming community.
+
+  <h2>🌱 About Kisan Motor Sathi</h2>
+
+  <div class="section-text">
+
+    <p>
+      Kisan Motor Sathi is an Android application
+      developed to solve a real-life problem faced
+      by farmers during field irrigation.
+    </p>
+
+    <p>
+      It helps farmers set a motor-running timer
+      and receive reminders when their selected
+      irrigation time is complete.
+    </p>
+
+    <p>
+      Our goal is to make farming easier by using
+      simple technology to encourage timely
+      motor shutdown.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- MY STORY -->
+
+<section class="info" style="background:#eaf4e7">
+
+  <h2>❤️ The Story Behind Kisan Motor Sathi</h2>
+
+  <div class="story">
+
+    <h3>A Real Problem. A Personal Experience. A Solution.</h3>
+
+    <p>
+      I developed Kisan Motor Sathi because I wanted
+      to solve a real-life problem that I experienced
+      in my own family.
+    </p>
+
+    <p>
+      My father is a farmer. Like many other farmers,
+      he regularly goes to the field to irrigate crops
+      using an electric water motor.
+    </p>
+
+    <p>
+      One day, after running the motor for several
+      hours, the electricity supply suddenly went off.
+      My father returned home without disconnecting
+      the motor from the main electricity supply.
+    </p>
+
+    <p>
+      Unfortunately, when electricity returned,
+      the motor was affected and eventually burnt out.
+    </p>
+
+    <p>
+      This incident made me think:
+    </p>
+
+    <div class="quote">
+      "What if an app could remind farmers
+      to switch off their motors before
+      leaving the field?"
+    </div>
+
+    <p>
+      That's how the idea of Kisan Motor Sathi was born.
+    </p>
+
+    <p>
+      I decided to develop an application where
+      farmers can set their desired motor-running
+      time and receive a reminder when that time
+      is complete.
+    </p>
+
+    <p>
+      Imagine a simple voice reminder saying:
+    </p>
+
+    <div class="quote">
+      "Singh Ji, ghar jaane se pehle
+      motor band kar dijiye!"
+    </div>
+
+    <p>
+      My mission is to use technology to solve
+      practical problems faced by farmers and
+      make their everyday lives a little easier.
+    </p>
+
+    <p style="text-align:center;font-weight:bold;color:#218344">
+      Developed with a farmer's problem in mind,
+      and a developer's passion for solving it.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="info">
+
+  <h2>🚜 Features & Future Vision</h2>
+
+  <p class="section-text">
+    Our vision is to build a useful digital companion
+    for farmers. Here are some features we aim to
+    provide and improve.
   </p>
 
-  <h3>Security & Verification</h3>
-  <p>Verify the APK using its SHA-256 checksum.</p>
+  <div class="features">
+
+    <div class="feature">
+      <div class="emoji">⏰</div>
+      <h3>Motor Running Timer</h3>
+      <p>
+        Set the desired running duration and
+        receive a reminder when the time is complete.
+      </p>
+    </div>
+
+    <div class="feature">
+      <div class="emoji">🔊</div>
+      <h3>Voice Reminders</h3>
+      <p>
+        Helpful voice alerts in Hindi so farmers
+        can easily understand the reminder.
+      </p>
+    </div>
+
+    <div class="feature">
+      <div class="emoji">🚜</div>
+      <h3>Multiple Motor Support</h3>
+      <p>
+        A future improvement to manage separate
+        motor timers for different fields.
+      </p>
+    </div>
+
+    <div class="feature">
+      <div class="emoji">🔔</div>
+      <h3>Repeated Notifications</h3>
+      <p>
+        Additional reminders if the farmer
+        hasn't acknowledged the first alert.
+      </p>
+    </div>
+
+    <div class="feature">
+      <div class="emoji">📊</div>
+      <h3>Irrigation History</h3>
+      <p>
+        Maintain a record of previous irrigation
+        sessions and motor-running durations.
+      </p>
+    </div>
+
+    <div class="feature">
+      <div class="emoji">🌐</div>
+      <h3>Regional Languages</h3>
+      <p>
+        Make the application easier to use
+        through Hindi and other regional languages.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- MISSION -->
+
+<section class="info" style="background:#eaf4e7">
+
+  <h2>🌾 Our Mission</h2>
+
+  <div class="section-text">
+
+    <p>
+      We believe technology should not only make
+      life modern but also solve everyday problems.
+    </p>
+
+    <p>
+      Sometimes, even a small reminder can help
+      prevent a big loss.
+    </p>
+
+    <h3 style="color:#218344">
+      Technology for Farmers. Solutions for Real Life.
+    </h3>
+
+  </div>
+
+</section>
+
+
+<!-- SECURITY -->
+
+<section class="info">
+
+  <h2>🔐 Security & Verification</h2>
+
+  <p>
+    Verify the downloaded APK using its
+    SHA-256 checksum.
+  </p>
 
   <a class="secondary"
      href="https://github.com/Jas1singh/Kisan_Sathi_Downloads/releases/download/v1.0.0/KisanMotorSathi-SHA256.txt">
+
      Download SHA-256 File
+
   </a>
 
   <br>
 
   <a class="secondary"
      href="https://github.com/Jas1singh/Kisan_Sathi_Downloads/releases/tag/v1.0.0">
+
      View Official GitHub Release
+
   </a>
+
+  <div class="safety">
+
+    <strong>⚠️ Important Safety Information</strong>
+
+    <p>
+      Kisan Motor Sathi is a reminder application.
+      It does not physically switch off or disconnect
+      the motor from the electricity supply.
+      Farmers must manually switch off and safely
+      disconnect their motors. Never rely solely
+      on a mobile notification for electrical safety.
+    </p>
+
+  </div>
+
 </section>
 
+
 <footer>
+
   © 2026 Kisan Motor Sathi. All rights reserved.
+
   <br><br>
-  Developed with ❤️ by <strong>Jaswant Singh</strong>
+
+  Developed with ❤️ by
+  <strong>Jaswant Singh</strong>
+
   <br><br>
-  Official Android Download Page
+
+  An idea inspired by a real farmer's problem.
+
+  <br>
+
+  <strong>Official Android Download Page</strong>
+
 </footer>
 
 </body>
 </html>
+
+
