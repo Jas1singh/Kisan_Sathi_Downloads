@@ -20,6 +20,84 @@ body {
   color: #183b26;
 }
 
+
+header {
+  flex-wrap: wrap;
+}
+
+  
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.brand h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.brand p {
+  margin: 0;
+  font-size: 12px;
+  color: #d5ead9;
+  letter-spacing: 0.5px;
+}
+
+@media(max-width:600px) {
+  .brand h2 {
+    font-size: 18px;
+  }
+
+  .brand p {
+    font-size: 11px;
+  }
+}
+
+
+.language-switch {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.lang-btn {
+  padding: 9px 15px;
+  border: 1px solid white;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.lang-btn.active {
+  background: white;
+  color: #164b2d;
+}
+
+.lang-btn:hover {
+  background: #e0f1e3;
+  color: #164b2d;
+}
+
+@media(max-width: 480px) {
+  header {
+    padding: 16px 5%;
+  }
+
+  header h2 {
+    font-size: 17px;
+  }
+
+  .language-switch {
+    width: 100%;
+    margin-left: 0;
+    justify-content: center;
+  }
+} 
+
 header {
   background: #164b2d;
   color: white;
@@ -207,8 +285,16 @@ footer {
 <header>
   <div class="logo">🌾</div>
   <h2>KISAN MOTOR SATHI</h2>
-</header>
+  <p>A Small Reminder. A Big Protection.</p>
 
+  <div class="language-switch">
+    <button id="englishBtn" class="lang-btn active"
+            onclick="changeLanguage('en')">English</button>
+
+    <button id="hindiBtn" class="lang-btn"
+            onclick="changeLanguage('hi')">हिन्दी</button>
+  </div>
+</header>
 <section class="hero">
 
   <h1>Welcome to Kisan Motor Sathi</h1>
@@ -247,30 +333,32 @@ footer {
 
 <section class="info">
 
-  <h2>🌱 About Kisan Motor Sathi</h2>
+  <h2 data-en="🌱 About Kisan Motor Sathi"
+      data-hi="🌱 किसान मोटर साथी के बारे में">
+    🌱 About Kisan Motor Sathi
+  </h2>
 
   <div class="section-text">
 
-    <p>
-      Kisan Motor Sathi is an Android application
-      developed to solve a real-life problem faced
-      by farmers during field irrigation.
+    <p
+      data-en="Kisan Motor Sathi is an Android application developed to solve a real-life problem faced by farmers during field irrigation."
+      data-hi="किसान मोटर साथी एक एंड्रॉइड एप्लिकेशन है, जिसे खेतों में सिंचाई के दौरान किसानों को होने वाली वास्तविक समस्याओं को हल करने के लिए विकसित किया गया है।">
+      Kisan Motor Sathi is an Android application developed to solve a real-life problem faced by farmers during field irrigation.
     </p>
 
-    <p>
-      It helps farmers set a motor-running timer
-      and receive reminders when their selected
-      irrigation time is complete.
+    <p
+      data-en="It helps farmers set a motor-running timer and receive reminders when their selected irrigation time is complete."
+      data-hi="यह किसानों को मोटर चलाने का समय सेट करने और निर्धारित सिंचाई का समय पूरा होने पर रिमाइंडर प्राप्त करने में मदद करता है।">
+      It helps farmers set a motor-running timer and receive reminders when their selected irrigation time is complete.
     </p>
 
-    <p>
-      Our goal is to make farming easier by using
-      simple technology to encourage timely
-      motor shutdown.
+    <p
+      data-en="Our goal is to make farming easier by using simple technology to encourage timely motor shutdown."
+      data-hi="हमारा उद्देश्य सरल तकनीक के माध्यम से समय पर मोटर बंद करने की याद दिलाकर खेती को आसान बनाना है।">
+      Our goal is to make farming easier by using simple technology to encourage timely motor shutdown.
     </p>
 
   </div>
-
 </section>
 
 
@@ -278,148 +366,261 @@ footer {
 
 <section class="info" style="background:#eaf4e7">
 
-  <h2>❤️ The Story Behind Kisan Motor Sathi</h2>
+<h2 data-en="❤️ The Story Behind Kisan Motor Sathi"
+    data-hi="❤️ किसान मोटर साथी के पीछे की कहानी">
+❤️ The Story Behind Kisan Motor Sathi
+</h2>
 
-  <div class="story">
+<div class="story">
 
-    <h3>A Real Problem. A Personal Experience. A Solution.</h3>
+<h3
+data-en="A Real Problem. A Personal Experience. A Solution."
+data-hi="एक वास्तविक समस्या। एक व्यक्तिगत अनुभव। एक समाधान।">
+A Real Problem. A Personal Experience. A Solution.
+</h3>
 
-    <p>
-      I developed Kisan Motor Sathi because I wanted
-      to solve a real-life problem that I experienced
-      in my own family.
-    </p>
+<p
+data-en="I developed Kisan Motor Sathi because I wanted to solve a real-life problem that I experienced in my own family."
+data-hi="मैंने किसान मोटर साथी को इसलिए विकसित किया क्योंकि मैं अपने परिवार में हुई एक वास्तविक समस्या का समाधान करना चाहता था।">
+I developed Kisan Motor Sathi because I wanted to solve a real-life problem that I experienced in my own family.
+</p>
 
-    <p>
-      My father is a farmer. Like many other farmers,
-      he regularly goes to the field to irrigate crops
-      using an electric water motor.
-    </p>
+<p
+data-en="My father is a farmer. Like many other farmers, he regularly goes to the field to irrigate crops using an electric water motor."
+data-hi="मेरे पिता एक किसान हैं। दूसरे किसानों की तरह, वे भी फसलों की सिंचाई के लिए नियमित रूप से खेत में बिजली की मोटर चलाने जाते हैं।">
+My father is a farmer. Like many other farmers, he regularly goes to the field to irrigate crops using an electric water motor.
+</p>
 
-    <p>
-      One day, after running the motor for several
-      hours, the electricity supply suddenly went off.
-      My father returned home without disconnecting
-      the motor from the main electricity supply.
-    </p>
+<p
+data-en="One day, after running the motor for several hours, the electricity supply suddenly went off. My father returned home without disconnecting the motor from the main electricity supply."
+data-hi="एक दिन, कई घंटों तक मोटर चलाने के बाद अचानक बिजली चली गई। मेरे पिता मुख्य बिजली सप्लाई से मोटर के तार अलग किए बिना घर वापस आ गए।">
+One day, after running the motor for several hours, the electricity supply suddenly went off. My father returned home without disconnecting the motor from the main electricity supply.
+</p>
 
-    <p>
-      Unfortunately, when electricity returned,
-      the motor was affected and eventually burnt out.
-    </p>
+<p
+data-en="Unfortunately, when electricity returned, the motor was affected and eventually burnt out."
+data-hi="दुर्भाग्यवश, जब बिजली वापस आई तो मोटर में खराबी आ गई और अंततः वह जल गई।">
+Unfortunately, when electricity returned, the motor was affected and eventually burnt out.
+</p>
 
-    <p>
-      This incident made me think:
-    </p>
+<p
+data-en="This incident made me think:"
+data-hi="इस घटना ने मुझे सोचने पर मजबूर कर दिया:">
+This incident made me think:
+</p>
 
-    <div class="quote">
-      "What if an app could remind farmers
-      to switch off their motors before
-      leaving the field?"
-    </div>
+<div class="quote"
+data-en="What if an app could remind farmers to switch off their motors before leaving the field?"
+data-hi="अगर कोई ऐप किसानों को खेत से जाने से पहले मोटर बंद करने की याद दिला सके तो कितना अच्छा होगा?">
+"What if an app could remind farmers to switch off their motors before leaving the field?"
+</div>
 
-    <p>
-      That's how the idea of Kisan Motor Sathi was born.
-    </p>
+<p
+data-en="That's how the idea of Kisan Motor Sathi was born."
+data-hi="यहीं से किसान मोटर साथी बनाने का विचार आया।">
+That's how the idea of Kisan Motor Sathi was born.
+</p>
 
-    <p>
-      I decided to develop an application where
-      farmers can set their desired motor-running
-      time and receive a reminder when that time
-      is complete.
-    </p>
+<p
+data-en="I decided to develop an application where farmers can set their desired motor-running time and receive a reminder when that time is complete."
+data-hi="मैंने एक ऐसा एप्लिकेशन बनाने का फैसला किया जिसमें किसान मोटर चलाने का समय निर्धारित कर सकें और समय पूरा होने पर उन्हें रिमाइंडर मिल सके।">
+I decided to develop an application where farmers can set their desired motor-running time and receive a reminder when that time is complete.
+</p>
 
-    <p>
-      Imagine a simple voice reminder saying:
-    </p>
+<p
+data-en="Imagine a simple voice reminder saying:"
+data-hi="कल्पना कीजिए कि एक आवाज़ आपको याद दिला रही है:">
+Imagine a simple voice reminder saying:
+</p>
 
-    <div class="quote">
-      "Singh Ji, ghar jaane se pehle
-      motor band kar dijiye!"
-    </div>
+<div class="quote"
+data-en="Singh Ji, ghar jaane se pehle motor band kar dijiye!"
+data-hi="सिंह जी, घर जाने से पहले मोटर बंद कर दीजिए!">
+"Singh Ji, ghar jaane se pehle motor band kar dijiye!"
+</div>
 
-    <p>
-      My mission is to use technology to solve
-      practical problems faced by farmers and
-      make their everyday lives a little easier.
-    </p>
+<p
+data-en="My mission is to use technology to solve practical problems faced by farmers and make their everyday lives a little easier."
+data-hi="मेरा उद्देश्य तकनीक के माध्यम से किसानों की वास्तविक समस्याओं का समाधान करना और उनके रोजमर्रा के जीवन को थोड़ा आसान बनाना है।">
+My mission is to use technology to solve practical problems faced by farmers and make their everyday lives a little easier.
+</p>
 
-    <p style="text-align:center;font-weight:bold;color:#218344">
-      Developed with a farmer's problem in mind,
-      and a developer's passion for solving it.
-    </p>
+<p style="text-align:center;font-weight:bold;color:#218344"
+data-en="Developed with a farmer's problem in mind, and a developer's passion for solving it."
+data-hi="एक किसान की समस्या को ध्यान में रखकर, और एक डेवलपर के उसे हल करने के जुनून के साथ विकसित।">
+Developed with a farmer's problem in mind, and a developer's passion for solving it.
+</p>
 
-  </div>
-
+</div>
 </section>
+
+
+<!-- FEATURES -->
 
 
 <!-- FEATURES -->
 
 <section class="info">
 
-  <h2>🚜 Features & Future Vision</h2>
+  <h2
+    data-en="🚜 Features & Future Vision"
+    data-hi="🚜 सुविधाएँ और भविष्य की योजना">
+    🚜 Features & Future Vision
+  </h2>
 
-  <p class="section-text">
+  <p class="section-text"
+    data-en="Our vision is to build a useful digital companion for farmers. Here are some features we aim to provide and improve."
+    data-hi="हमारा उद्देश्य किसानों के लिए एक उपयोगी डिजिटल साथी बनाना है। यहाँ कुछ ऐसी सुविधाएँ हैं जिन्हें हम उपलब्ध कराने और बेहतर बनाने का लक्ष्य रखते हैं।">
+
     Our vision is to build a useful digital companion
     for farmers. Here are some features we aim to
     provide and improve.
+
   </p>
 
   <div class="features">
 
+    <!-- FEATURE 1 -->
+
     <div class="feature">
+
       <div class="emoji">⏰</div>
-      <h3>Motor Running Timer</h3>
-      <p>
+
+      <h3
+        data-en="Motor Running Timer"
+        data-hi="मोटर चलाने का टाइमर">
+        Motor Running Timer
+      </h3>
+
+      <p
+        data-en="Set the desired running duration and receive a reminder when the time is complete."
+        data-hi="मोटर चलाने का समय निर्धारित करें और समय पूरा होने पर रिमाइंडर प्राप्त करें।">
+
         Set the desired running duration and
         receive a reminder when the time is complete.
+
       </p>
+
     </div>
 
+
+    <!-- FEATURE 2 -->
+
     <div class="feature">
+
       <div class="emoji">🔊</div>
-      <h3>Voice Reminders</h3>
-      <p>
+
+      <h3
+        data-en="Voice Reminders"
+        data-hi="आवाज़ द्वारा रिमाइंडर">
+        Voice Reminders
+      </h3>
+
+      <p
+        data-en="Helpful voice alerts in Hindi so farmers can easily understand the reminder."
+        data-hi="हिंदी में आवाज़ के माध्यम से सूचना, ताकि किसान आसानी से रिमाइंडर समझ सकें।">
+
         Helpful voice alerts in Hindi so farmers
         can easily understand the reminder.
+
       </p>
+
     </div>
 
+
+    <!-- FEATURE 3 -->
+
     <div class="feature">
+
       <div class="emoji">🚜</div>
-      <h3>Multiple Motor Support</h3>
-      <p>
+
+      <h3
+        data-en="Multiple Motor Support"
+        data-hi="कई मोटरों के लिए सहायता">
+        Multiple Motor Support
+      </h3>
+
+      <p
+        data-en="A future improvement to manage separate motor timers for different fields."
+        data-hi="भविष्य में अलग-अलग खेतों की मोटरों के लिए अलग-अलग टाइमर की सुविधा।">
+
         A future improvement to manage separate
         motor timers for different fields.
+
       </p>
+
     </div>
 
+
+    <!-- FEATURE 4 -->
+
     <div class="feature">
+
       <div class="emoji">🔔</div>
-      <h3>Repeated Notifications</h3>
-      <p>
+
+      <h3
+        data-en="Repeated Notifications"
+        data-hi="बार-बार सूचनाएँ">
+        Repeated Notifications
+      </h3>
+
+      <p
+        data-en="Additional reminders if the farmer hasn't acknowledged the first alert."
+        data-hi="यदि किसान पहली सूचना पर ध्यान नहीं देता है, तो अतिरिक्त रिमाइंडर भेजना।">
+
         Additional reminders if the farmer
         hasn't acknowledged the first alert.
+
       </p>
+
     </div>
 
+
+    <!-- FEATURE 5 -->
+
     <div class="feature">
+
       <div class="emoji">📊</div>
-      <h3>Irrigation History</h3>
-      <p>
+
+      <h3
+        data-en="Irrigation History"
+        data-hi="सिंचाई का इतिहास">
+        Irrigation History
+      </h3>
+
+      <p
+        data-en="Maintain a record of previous irrigation sessions and motor-running durations."
+        data-hi="पिछले सिंचाई सत्रों और मोटर चलने की अवधि का रिकॉर्ड रखना।">
+
         Maintain a record of previous irrigation
         sessions and motor-running durations.
+
       </p>
+
     </div>
 
+
+    <!-- FEATURE 6 -->
+
     <div class="feature">
+
       <div class="emoji">🌐</div>
-      <h3>Regional Languages</h3>
-      <p>
+
+      <h3
+        data-en="Regional Languages"
+        data-hi="क्षेत्रीय भाषाएँ">
+        Regional Languages
+      </h3>
+
+      <p
+        data-en="Make the application easier to use through Hindi and other regional languages."
+        data-hi="हिंदी और अन्य क्षेत्रीय भाषाओं के माध्यम से एप्लिकेशन को उपयोग में आसान बनाना।">
+
         Make the application easier to use
         through Hindi and other regional languages.
+
       </p>
+
     </div>
 
   </div>
@@ -427,29 +628,33 @@ footer {
 </section>
 
 
+
 <!-- MISSION -->
 
 <section class="info" style="background:#eaf4e7">
 
-  <h2>🌾 Our Mission</h2>
+ <h2 data-en="🌾 Our Mission"
+    data-hi="🌾 हमारा उद्देश्य">
+🌾 Our Mission
+</h2>
 
-  <div class="section-text">
+<p
+data-en="We believe technology should not only make life modern but also solve everyday problems."
+data-hi="हम मानते हैं कि तकनीक का उद्देश्य केवल जीवन को आधुनिक बनाना ही नहीं, बल्कि रोजमर्रा की समस्याओं का समाधान करना भी है।">
+We believe technology should not only make life modern but also solve everyday problems.
+</p>
 
-    <p>
-      We believe technology should not only make
-      life modern but also solve everyday problems.
-    </p>
+<p
+data-en="Sometimes, even a small reminder can help prevent a big loss."
+data-hi="कभी-कभी एक छोटा सा रिमाइंडर भी बड़े नुकसान को रोकने में मदद कर सकता है।">
+Sometimes, even a small reminder can help prevent a big loss.
+</p>
 
-    <p>
-      Sometimes, even a small reminder can help
-      prevent a big loss.
-    </p>
-
-    <h3 style="color:#218344">
-      Technology for Farmers. Solutions for Real Life.
-    </h3>
-
-  </div>
+<h3
+data-en="Technology for Farmers. Solutions for Real Life."
+data-hi="किसानों के लिए तकनीक। वास्तविक जीवन की समस्याओं का समाधान।">
+Technology for Farmers. Solutions for Real Life.
+</h3>
 
 </section>
 
@@ -481,20 +686,21 @@ footer {
 
   </a>
 
-  <div class="safety">
+ <div class="safety">
 
-    <strong>⚠️ Important Safety Information</strong>
+<strong
+data-en="⚠️ Important Safety Information"
+data-hi="⚠️ महत्वपूर्ण सुरक्षा जानकारी">
+⚠️ Important Safety Information
+</strong>
 
-    <p>
-      Kisan Motor Sathi is a reminder application.
-      It does not physically switch off or disconnect
-      the motor from the electricity supply.
-      Farmers must manually switch off and safely
-      disconnect their motors. Never rely solely
-      on a mobile notification for electrical safety.
-    </p>
+<p
+data-en="Kisan Motor Sathi is a reminder application. It does not physically switch off or disconnect the motor from the electricity supply. Farmers must manually switch off and safely disconnect their motors. Never rely solely on a mobile notification for electrical safety."
+data-hi="किसान मोटर साथी केवल एक रिमाइंडर एप्लिकेशन है। यह मोटर को बिजली की सप्लाई से अपने आप बंद या डिस्कनेक्ट नहीं करता है। किसानों को अपनी मोटर स्वयं सुरक्षित तरीके से बंद और डिस्कनेक्ट करनी होगी। बिजली की सुरक्षा के लिए केवल मोबाइल नोटिफिकेशन पर निर्भर न रहें।">
+Kisan Motor Sathi is a reminder application. It does not physically switch off or disconnect the motor from the electricity supply. Farmers must manually switch off and safely disconnect their motors. Never rely solely on a mobile notification for electrical safety.
+</p>
 
-  </div>
+</div>
 
 </section>
 
@@ -518,6 +724,53 @@ footer {
 
 </footer>
 
+
+<script>
+
+function changeLanguage(lang) {
+
+  // Change all translated text
+  document.querySelectorAll("[data-en][data-hi]")
+    .forEach(element => {
+
+      element.textContent = element.getAttribute(
+        lang === "hi" ? "data-hi" : "data-en"
+      );
+
+    });
+
+  // Update button appearance
+  document.getElementById("englishBtn")
+    .classList.toggle("active", lang === "en");
+
+  document.getElementById("hindiBtn")
+    .classList.toggle("active", lang === "hi");
+
+  // Update page language
+  document.documentElement.lang =
+    lang === "hi" ? "hi" : "en";
+
+  // Remember visitor's language
+  try {
+    localStorage.setItem("kisanLanguage", lang);
+  } catch (error) {
+    // Language switching still works without storage.
+  }
+
+}
+
+// Restore previously selected language
+let savedLanguage = "en";
+
+try {
+  savedLanguage =
+    localStorage.getItem("kisanLanguage") || "en";
+} catch (error) {}
+
+changeLanguage(savedLanguage);
+
+</script>
+  
 </body>
 </html>
 
